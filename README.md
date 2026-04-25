@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br>I am a passionate developer focused on Android and Web Development, with a strong interest in building responsive and user-friendly applications.  <br><br>🔭 Currently working on enhancing my skills in Android and modern web technologies  <br>🌱 Continuously learning new tools, frameworks, and best practices  <br>👯 Open to collaborating on frontend development projects  <br>🤔 Seeking opportunities to strengthen my backend development skills  <br>💬 Ask me about web development, Android development, and APIs  <br>⚡ Fun fact: I enjoy exploring new technologies and constantly challenging myself to grow as a developer
+<br>I am a passionate developer focused on Android and Web Development, with a strong interest in building responsive and user-friendly applications.  <br><br>🔭 Currently working on enhancing my skills in Android and modern web technologies  <br>🌱 Continuously learning new tools, frameworks, and best practices  <br>👯 Open to collaborating on full stack development projects  <br>🤔 Seeking opportunities to strengthen my backend development skills  <br>💬 Ask me about web development, Android development, and APIs  <br>⚡ Fun fact: I enjoy exploring new technologies and constantly challenging myself to grow as a developer
 
 
 ## 🌐 Socials:
